@@ -1,0 +1,8 @@
+transformers
+datasets
+torch
+gradio
+pandas
+scikit-learn
+evaluate
+accelerate
